@@ -1,0 +1,39 @@
+
+    body{
+        display: flex;
+        justify-content: center;
+    }
+    h1{
+        color: rgb(56, 90, 20);
+    }
+    button{color: beige;
+
+    }
+
+img{
+    width: 200px;
+    height: 200px;
+}
+h1{
+    display: flex;
+    justify-content: center;
+    
+
+}
+p{
+    display: flex;
+    justify-content: center;
+}
+p{
+    color: rgb(0, 6, 10);
+}
+img {
+  margin-right: 15px;
+}
+body {
+  background-image: url('download\ \(2\).jpg');
+  background-size: cover;       /* Faz a imagem cobrir toda a tela */
+  background-position: center;   /* Centraliza a imagem */
+  background-repeat: no-repeat;  /* Evita que a imagem se repita */
+  background-attachment: fixed;  /* Mantém o fundo fixo ao rolar a página */
+}
